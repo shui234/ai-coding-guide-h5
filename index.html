@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="AI Coding 项目指南：找到适合自己的项目，照着步骤和提示词做出第一个作品。"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>AI Coding 项目指南</title>
+    <link rel="icon" href="./assets/hero-ai-guide.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <a class="brand" href="#/home" aria-label="AI Coding 项目指南首页">
+          <span class="brand__mark">AI</span>
+          <span>
+            <strong>AI Coding</strong>
+            <small>项目指南</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav">
+          <a href="#/home" data-nav="home"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg></span><span>首页</span></a>
+          <a href="#/projects" data-nav="projects"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v10a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z"/></svg></span><span>项目库</span></a>
+          <a href="#/tutorials" data-nav="tutorials"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.5A2.5 2.5 0 0 1 4.5 2H9a3 3 0 0 1 3 3v17a3 3 0 0 0-3-3H4.5A2.5 2.5 0 0 1 2 16.5Z"/><path d="M22 4.5A2.5 2.5 0 0 0 19.5 2H15a3 3 0 0 0-3 3v17a3 3 0 0 1 3-3h4.5a2.5 2.5 0 0 0 2.5-2.5Z"/></svg></span><span>教程</span></a>
+          <a href="#/toolbox/tools" data-nav="toolbox"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5-5l2.1 2.1-8.4 8.4-2.1-2.1a4 4 0 0 0 5 5l8.4-8.4Z"/><path d="m13 9 8 8-4 4-8-8"/></svg></span><span>工具箱</span></a>
+        </nav>
+
+        <div class="sidebar__foot">
+          <a href="#/progress" class="progress-link" data-nav="progress">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="m9 11 3 3L22 4"/></svg></span>
+            <span>
+              <strong>我的进度</strong>
+              <small id="sidebar-progress-text">继续完成第一个作品</small>
+            </span>
+          </a>
+          <p>内容版本 <span id="data-version">-</span></p>
+        </div>
+      </aside>
+
+      <div class="app-column">
+        <header class="mobile-header">
+          <a class="mobile-brand" href="#/home"><span>AI</span><strong>项目指南</strong></a>
+          <strong id="mobile-page-title">首页</strong>
+          <a class="mobile-progress" href="#/progress" aria-label="查看我的进度">✓</a>
+        </header>
+
+        <main id="app-main" tabindex="-1">
+          <div class="initial-loading">
+            <span class="loading-mark">AI</span>
+            <p>正在整理项目指南...</p>
+          </div>
+        </main>
+      </div>
+
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <a href="#/home" data-nav="home"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg></span><small>首页</small></a>
+        <a href="#/projects" data-nav="projects"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v10a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z"/></svg></span><small>项目库</small></a>
+        <a href="#/tutorials" data-nav="tutorials"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.5A2.5 2.5 0 0 1 4.5 2H9a3 3 0 0 1 3 3v17a3 3 0 0 0-3-3H4.5A2.5 2.5 0 0 1 2 16.5Z"/><path d="M22 4.5A2.5 2.5 0 0 0 19.5 2H15a3 3 0 0 0-3 3v17a3 3 0 0 1 3-3h4.5a2.5 2.5 0 0 0 2.5-2.5Z"/></svg></span><small>教程</small></a>
+        <a href="#/toolbox/tools" data-nav="toolbox"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5-5l2.1 2.1-8.4 8.4-2.1-2.1a4 4 0 0 0 5 5l8.4-8.4Z"/><path d="m13 9 8 8-4 4-8-8"/></svg></span><small>工具箱</small></a>
+      </nav>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./data/content.js"></script>
+    <script src="./scripts/app.js"></script>
+  </body>
+</html>
